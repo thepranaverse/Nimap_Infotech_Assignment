@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles/add.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>Add Product</h2>
+
+      <form action="/add" method="POST">
+        <input
+          type="text"
+          name="productName"
+          placeholder="Product Name"
+          required
+        />
+
+        <select name="category">
+          <option value="Electronics">Electronics</option>
+          <option value="Clothing">Clothing</option>
+          <option value="Books">Books</option>
+          <option value="Furniture">Furniture</option>
+        </select>
+
+        <textarea
+          name="description"
+          placeholder="Product Description (optional)"
+          rows="3"
+        ></textarea>
+
+        <input type="number" name="price" placeholder="Price" required />
+
+        <button type="submit">Add Product</button>
+      </form>
+    </div>
+  </body>
+</html>

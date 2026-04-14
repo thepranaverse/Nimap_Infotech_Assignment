@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Products</title>
+  <link rel="stylesheet" href="/styles/home.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>All Products</h1>
+    <a href="/add-product" class="add-btn">+ Add Product</a>
+  </div>
+
+  <div class="container">
+    <% products.forEach(product => { %>
+      <div class="card">
+
+        <h3 class="title"><%= product.productName %></h3>
+
+        <p class="category">
+          Category: <span><%= product.category %></span>
+        </p>
+
+        <p class="desc">
+          <%= product.description || "No description" %>
+        </p>
+
+        <p class="price">₹ <%= product.price %></p>
+
+        <a href="/<%= product._id %>" class="view-btn">View Details</a>
+
+        <form action="/remove/<%= product._id %>" method="POST" class="del-btn">
+          <button type="submit">Delete</button>
+        </form>
+
+      </div>
+    <% }) %>
+  </div>
+
+</body>
+</html>

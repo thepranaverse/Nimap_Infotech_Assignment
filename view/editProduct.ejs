@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles/edit.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h2>Edit Product</h2>
+
+        <form action="/update/<%= product._id %>" method="POST">
+
+          <label>Product Name</label>
+          <input
+            type="text"
+            name="productName"
+            value="<%= product.productName %>"
+            required
+          />
+
+          <label>Category</label>
+          <select name="category">
+            <option <%= product.category === "Electronics" ? "selected" : "" %>>Electronics</option>
+            <option <%= product.category === "Clothing" ? "selected" : "" %>>Clothing</option>
+            <option <%= product.category === "Books" ? "selected" : "" %>>Books</option>
+            <option <%= product.category === "Furniture" ? "selected" : "" %>>Furniture</option>
+          </select>
+
+          <label>Price</label>
+          <input
+            type="number"
+            name="price"
+            value="<%= product.price %>"
+            required
+          />
+
+          <div class="actions">
+            <button type="submit" class="update-btn">Update</button>
+            <a href="/" class="cancel-btn">Cancel</a>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

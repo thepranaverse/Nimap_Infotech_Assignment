@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* Center everything */
+.center-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.product-card {
+  background: white;
+  padding: 25px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Title */
+.title {
+  margin: 0;
+  color: #2c3e50;
+}
+
+/* Category */
+.category {
+  margin: 10px 0;
+  color: #555;
+}
+
+.category span {
+  color: #3498db;
+  font-weight: bold;
+}
+
+/* Description */
+.description {
+  font-size: 14px;
+  color: #777;
+  margin: 10px 0;
+}
+
+/* Price */
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+/* Buttons */
+.actions {
+  margin-top: 15px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.back-btn {
+  background: #7f8c8d;
+  color: white;
+}
+
+.edit-btn {
+  background: #f39c12;
+  color: white;
+}
